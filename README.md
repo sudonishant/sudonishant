@@ -1,5 +1,5 @@
- <div align="center">
-  <img src="profile_avatar.png" width="220" alt="Neeshant profile avatar" style="border-radius: 50%;">
+<div align="center">
+  <img src="profile_avatar.png" width="220" alt="Neeshant profile avatar">
 
   # 🛡️ Neeshant (sudonishant)
   ### `Cybersecurity Researcher | Systems Developer`
@@ -7,8 +7,8 @@
   <p>Building defensive security tools, resilient systems, and practical cross-platform software.</p>
 
   <p>
-    <a href="https://www.neeshant.online/">
-      <img src="https://img.shields.io/badge/Portfolio-neeshant.online-00c853?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio">
+    <a href="https://neeshant.in/">
+      <img src="https://img.shields.io/badge/Portfolio-neeshant.in-00c853?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio">
     </a>
     <a href="https://github.com/sudonishant">
       <img src="https://img.shields.io/badge/GitHub-sudonishant-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
@@ -33,7 +33,7 @@ I’m a cybersecurity researcher and software developer focused on defensive sec
 - 🔭 **Areas of interest:** AI trust and safety, scam-prevention workflows, and digital-media forensics.
 - 📱 **App development:** Building cross-platform applications with Flutter and Dart.
 - 🛠️ **Systems and automation:** Linux, OSINT tooling, and automation with Python, Go, Bash, and C++.
-- 🚀 **Portfolio:** Visit [neeshant.online](https://www.neeshant.online/) or explore my [interactive terminal project](https://neeshant.is-a.dev/).
+- 🚀 **Portfolio:** Visit [neeshant.in](https://neeshant.in/) or explore my [interactive terminal project](https://terminal.neeshant.in/).
 
 ---
 
@@ -89,8 +89,8 @@ I’m a cybersecurity researcher and software developer focused on defensive sec
 
 ### 📫 Connect & Secure Communication
 
-- 🌐 **Portfolio:** [neeshant.online](https://www.neeshant.online/)
-- 🖥️ **Interactive terminal:** [neeshant.is-a.dev](https://neeshant.is-a.dev/)
+- 🌐 **Portfolio:** [neeshant.in](https://neeshant.in/)
+- 🖥️ **Interactive terminal:** [terminal.neeshant.in](https://terminal.neeshant.in/)
 - 📧 **Email:** [sudonishant@gmail.com](mailto:sudonishant@gmail.com)
 - 💼 **LinkedIn:** [Nishant Kumar](https://linkedin.com/in/nishant-kumar-423870291)
 - 🎮 **Discord:** `sudonishant`
