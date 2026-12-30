@@ -129,6 +129,12 @@ These are my officially earned GitHub achievements. View them all on [my achieve
 
 ---
 
+### 🤝 Open Source Contributions
+
+- **[NVIDIA/garak #2536](https://github.com/NVIDIA/garak/pull/2536)** — `fix(resources): re-raise original exceptions in load_advbench()` — fixed `load_advbench()` to use a bare `raise` so the original `HTTPError` / `ParserError` (with status code and message) is preserved instead of raising the bare exception class, with new unit tests in `tests/resources/test_common.py`. DCO signed-off.
+
+---
+
 ### 📊 GitHub Telemetry
 
 <div align="center">
