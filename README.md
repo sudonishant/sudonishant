@@ -146,6 +146,14 @@ These are my officially earned GitHub achievements. View them all on [my achieve
   <img src="https://komarev.com/ghpvc/?username=sudonishant&color=00c853&style=for-the-badge&label=Profile%20Views" alt="Profile views">
 </div>
 
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sudonishant/sudonishant/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sudonishant/sudonishant/output/github-contribution-grid-snake.svg">
+    <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/sudonishant/sudonishant/output/github-contribution-grid-snake.svg">
+  </picture>
+</div>
+
 ### ❤️ Support My Work
 
 If my open-source security tools, scanners, or write-ups helped your studies, home lab, or authorized security work, you can support development through [GitHub Sponsors](https://github.com/sponsors/sudonishant). Sponsorship helps me keep tools maintained, documented, and free for students and defenders.
