@@ -74,6 +74,32 @@ I’m a cybersecurity researcher and software developer focused on defensive sec
 
 ---
 
+### 🏆 GitHub Achievements
+
+<p align="center">
+  <a href="https://github.com/sudonishant?achievement=pair-extraordinaire&tab=achievements">
+    <img src="https://github.githubassets.com/assets/pair-extraordinaire-default-579438a20e01.png" width="64" alt="Achievement: Pair Extraordinaire">
+  </a>
+  <a href="https://github.com/sudonishant?achievement=pull-shark&tab=achievements">
+    <img src="https://github.githubassets.com/assets/pull-shark-bronze-a37accb528d1.png" width="64" alt="Achievement: Pull Shark Bronze">
+  </a>
+  <a href="https://github.com/sudonishant?achievement=yolo&tab=achievements">
+    <img src="https://github.githubassets.com/assets/yolo-default-be0bbff04951.png" width="64" alt="Achievement: YOLO">
+  </a>
+  <a href="https://github.com/sudonishant?achievement=quickdraw&tab=achievements">
+    <img src="https://github.githubassets.com/assets/quickdraw-default-39c6aec8ff89.png" width="64" alt="Achievement: Quickdraw">
+  </a>
+</p>
+
+- 🤝 **Pair Extraordinaire** — earned through co-authored work
+- 🦈 **Pull Shark (Bronze) ×2** — earned by merging pull requests
+- 🎭 **YOLO** — earned by merging a pull request without review
+- ⚡ **Quickdraw** — earned by closing an issue or PR within minutes
+
+These are my officially earned GitHub achievements. View them all on [my achievements tab](https://github.com/sudonishant?tab=achievements).
+
+---
+
 ### 🛠️ Technical Stack & Tooling
 
 #### 💻 Languages & Frameworks
