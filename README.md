@@ -140,10 +140,11 @@ These are my officially earned GitHub achievements. View them all on [my achieve
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=sudonishant&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Neeshant's GitHub stats">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sudonishant&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Most-used languages">
+  <br>
+  <img src="https://github-readme-streak-stats.vercel.app/?user=sudonishant&theme=tokyonight&hide_border=true" alt="Neeshant's GitHub contribution streak">
+  <br>
+  <img src="https://komarev.com/ghpvc/?username=sudonishant&color=00c853&style=for-the-badge&label=Profile%20Views" alt="Profile views">
 </div>
-
----
----
 
 ### ❤️ Support My Work
 
