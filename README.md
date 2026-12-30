@@ -48,6 +48,32 @@ I’m a cybersecurity researcher and software developer focused on defensive sec
 
 ---
 
+### 🚀 Featured Projects
+
+#### 🛡️ Security & Forensics
+
+- **[aegiseye-forensics](https://github.com/sudonishant/aegiseye-forensics)** — Local CLI for OSINT, email triage, image metadata/ELA, binary checks, and MCP tools for incident response.
+- **[vanguard-scanner](https://github.com/sudonishant/vanguard-scanner)** — Python CLI web scanner for authorized testing: same-domain crawling, header audits, heuristic probes, and interactive HTML reports.
+- **[SUDO-SPANDR](https://github.com/sudonishant/SUDO-SPANDR)** — Local-first email evidence triage workspace with a Vite/React UI, optional FastAPI service, and Vercel adapters.
+- **[scamurai](https://github.com/sudonishant/scamurai)** — PS-03 social media coordinated disinformation detection system with an evidence-first investigation platform.
+
+#### 🧰 Systems & Developer Tools
+
+- **[nee-wifi-fixer](https://github.com/sudonishant/nee-wifi-fixer)** — Root-required Python TUI for Linux Wi-Fi diagnosis and best-effort repair with NetworkManager, rfkill, iproute, and sysfs.
+- **[pi-control-center](https://github.com/sudonishant/pi-control-center)** — Node.js/Express dashboard for SSH-based Raspberry Pi administration with a phone-relay surface.
+- **[devpulse-ai](https://github.com/sudonishant/devpulse-ai)** — Local FastAPI/Next.js multi-agent code-audit and incident-simulation demo with provider integrations and LangGraph orchestration.
+
+#### 📱 Apps & Web Platforms
+
+- **[omnidetect-ai](https://github.com/sudonishant/omnidetect-ai)** — React/Vite and Node/Express workspace for media metadata inspection and AI-likelihood analysis of images, audio, and documents.
+- **[AgriMind](https://github.com/sudonishant/AgriMind)** — Edge-AI smart farming system with wildlife/crop protection, ESP32 fail-closed irrigation, and WhatsApp automation.
+- **[ISM-AccessPath](https://github.com/sudonishant/ISM-AccessPath)** — Flutter prototype for exploring accessibility information about IIT (ISM) Dhanbad and nearby places.
+- **[aethersense](https://github.com/sudonishant/aethersense)** — Experimental C++17 Wi-Fi signal scanner with a Node.js/WebSocket and Three.js dashboard for interactive visualization.
+
+> Explore all 41 public repositories on my [GitHub profile](https://github.com/sudonishant?tab=repositories).
+
+---
+
 ### 🛠️ Technical Stack & Tooling
 
 #### 💻 Languages & Frameworks
