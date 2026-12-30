@@ -145,6 +145,18 @@ These are my officially earned GitHub achievements. View them all on [my achieve
 ---
 ---
 
+### ❤️ Support My Work
+
+If my open-source security tools, scanners, or write-ups helped your studies, home lab, or authorized security work, you can support development through [GitHub Sponsors](https://github.com/sponsors/sudonishant). Sponsorship helps me keep tools maintained, documented, and free for students and defenders.
+
+<p>
+  <a href="https://github.com/sponsors/sudonishant">
+    <img src="https://img.shields.io/badge/Sponsor_on_GitHub-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="Sponsor on GitHub">
+  </a>
+</p>
+
+---
+
 ### 📫 Connect & Secure Communication
 
 - 🌐 **Portfolio:** [neeshant.in](https://neeshant.in/)
