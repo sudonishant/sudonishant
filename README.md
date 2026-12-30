@@ -34,6 +34,7 @@ I’m a cybersecurity researcher and software developer focused on defensive sec
 - 📱 **App development:** Building cross-platform applications with Flutter and Dart.
 - 🛠️ **Systems and automation:** Linux, OSINT tooling, and automation with Python, Go, Bash, and C++.
 - 🚀 **Portfolio:** Visit [neeshant.in](https://neeshant.in/) or explore my [interactive terminal project](https://terminal.neeshant.in/).
+- 🎯 **Current focus:** Defensive security tooling, email/media forensics, scam-prevention workflows, and polished cross-platform developer tools — with a focus on clean, documented, open-source releases.
 
 ---
 
